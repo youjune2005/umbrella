@@ -31,7 +31,7 @@ import {
   CARD_ISSUERS,
   STATIONS,
   isLocationMasterId,
-} from "/js/backend.js?v=141";
+} from "/js/backend.js?v=142";
 import { startQrScan, stopQrScan, setTorch, getTorchOn, fitQrVideoCover } from "/js/qr-scan.js?v=60";
 import { createDoorSync } from "/js/door-sync.js?v=10";
 import {

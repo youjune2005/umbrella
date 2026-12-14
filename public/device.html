@@ -121,7 +121,7 @@ import {
   getMode, loginDevice, openDoor, health, debugRecent, getDevicePresence,
   watchDevicePresence, watchDeviceEvents, getRecentDeviceEvent, friendlyError,
   STATIONS, MAX_HW_SLOT, stationLabel, bindUmbrellaTagEditor,
-} from "/js/backend.js?v=140";
+} from "/js/backend.js?v=141";
 
 const $ = (id) => document.getElementById(id);
 const stationsOrdered = [...STATIONS].sort((a, b) => Number(!!b.live) - Number(!!a.live));

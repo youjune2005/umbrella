@@ -39,8 +39,8 @@ const cfg = window.UMBRELLA || {};
 const fb = cfg.firebase || {};
 export const MAX_HW_SLOT = (cfg.cost && cfg.cost.maxHwSlot) || 2;
 export const TOTAL_SLOTS = 6;
-/** 화면 문구는 48시간. 지금은 테스트용으로 48초. */
-export const RENT_LIMIT_MS = 48 * 1000;
+/** 대여 제한 48시간. 이 안에 반납하면 추가 요금이 없다. */
+export const RENT_LIMIT_MS = 48 * 60 * 60 * 1000;
 /** 48시간 초과 후: 5분마다 1,000원 */
 export const OVERDUE_FEE_WON = 1000;
 export const OVERDUE_FEE_UNIT_MS = 5 * 60 * 1000;

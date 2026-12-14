@@ -22,7 +22,7 @@ const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.HOST || "0.0.0.0";
 const DEVICE_KEY = process.env.DEVICE_KEY || "umbrella-device";
 const MAX_HW_SLOT = 2;
-const RENT_LIMIT_MS = 48 * 1000;
+const RENT_LIMIT_MS = 48 * 60 * 60 * 1000;
 const STATIONS = [
   ["A1", "형남공학관 2층 입구"],
   ["B2", "중앙도서관 출입구"],
